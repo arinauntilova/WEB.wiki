@@ -1,25 +1,3 @@
-# О команде:
-
-- Ле Ни Куанг
-  * Группа: ИУ7И-86Б
-  * Github: [[lnq99|https://github.com/lnq99]]
-  * Telegram: @lnq99
-
-- Турсунов Жасурбек 
-  * Группа: ИУ7-86Б
-  * Github: [[tursunovJr|https://github.com/tursunovJr]]
-  * Telegram: @tursunov1
-
-- Казакова Элиза
-  * Группа: ИУ7-86Б
-  * Github: - [[elizakaz]]
-  * Telegram: @elizakaz
-
-- Унтилова Арина
-  * Группа: ИУ7-86Б
-  * Github: [[arinauntilova|https://github.com/arinauntilova]]
-  * Telegram: @arina_untilova
-
 # Техническое задание
 ## Тема
 Веб-приложение, прототип социальной сети
